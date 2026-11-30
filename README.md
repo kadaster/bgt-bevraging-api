@@ -1,4 +1,4 @@
-# bgt-bevraging-api
+# BGT Bervraging API
 De BGT Bevraging API is bedoeld om BGT object gegevens op te vragen uit de landelijke voorziening basisregistratie 
 grootschalige topografie (LV BGT) en deze te muteren of om een bronhouder registratie mee bij te werken. 
 
@@ -8,6 +8,7 @@ Zie voor de laatste ontwikkelingen de informatie onder [Releasenotes](https://gi
 Raadpleeg voor meer informatie over de BGT Bevraging API de pagina [BGT Bevraging API](https://www.kadaster.nl/zakelijk/registraties/basisregistraties/bgt/bgt-producten) op de website van het Kadaster.
 
 Wilt u gebruikmaken van de BGT Bevraging API, vraag dan door middel van [dit formulier](https://formulieren.kadaster.nl/aanvraag_bgt_bevraging_api_productie) een API Key aan.
+Daarnaast moeten bronhouders via Kadaster geautoriseerd worden voor het gebruik van de BGT Aanlevering API.
 
 Om u als gebruiker op weg te helpen bij de implementatie van de BGT Bevraging API is het Getting Started bestand beschikbaar gesteld. Hierin is de belangrijkste informatie opgenomen over de BGT Bevraging API.
 
