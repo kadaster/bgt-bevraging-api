@@ -8,7 +8,7 @@ Zie voor de laatste ontwikkelingen de informatie onder [Releasenotes](https://gi
 Raadpleeg voor meer informatie over de BGT Bevraging API de pagina [BGT Bevraging API](https://www.kadaster.nl/zakelijk/registraties/basisregistraties/bgt/bgt-producten) op de website van het Kadaster.
 
 Wilt u gebruikmaken van de BGT Bevraging API, vraag dan door middel van [dit formulier](https://formulieren.kadaster.nl/aanvraag_bgt_bevraging_api_productie) een API Key aan.
-Daarnaast moeten bronhouders via Kadaster geautoriseerd worden voor het gebruik van de BGT Aanlevering API.
+Daarnaast moeten bronhouders via Kadaster geautoriseerd worden voor het gebruik van de BGT Bevraging API, hiervoor is een PKI-OVerheid certificaat nodig, deze is te verkrijgen via een Cetification Authority (CA).
 
 Om u als gebruiker op weg te helpen bij de implementatie van de BGT Bevraging API is het Getting Started bestand beschikbaar gesteld. Hierin is de belangrijkste informatie opgenomen over de BGT Bevraging API.
 
@@ -19,7 +19,7 @@ Heeft u vragen over de BGT Bevraging API of wilt u een bug of verbetering melden
 __Documentatie__
 
 * [Getting started](https://github.com/kadaster/bgt-bevraging-api/blob/concept-OAS/Getting%20started.md)
-* Technische specificaties van de API in [Swagger-formaat](https://kadaster.github.io/bgt-bevraging-api/Technische%20specificatie/) of in [Redoc-formaat](https://kadaster.github.io/bgt-bevraging-api/Technische%20specificatie/Redoc/)
+* Technische specificaties van de API in [Swagger-formaat](./swagger-ui) of in [Redoc-formaat](./redoc)
 * Tabel ['wat zit in welk endpoint'](https://github.com/kadaster/bgt-bevraging-api/blob/concept-OAS/Documentatie/Wat%20zit%20in%20welk%20endpoint.pdf).
 
 __Bronnen__
